@@ -1,0 +1,11 @@
+##Parts List ##
+
+For each panel, you will want:
+- ch n20 3 dc motors (x4)
+- 2 mm screws 3 mm long phillips head (x12)
+- 3 mm screws 3 mm long phillips head (x32)
+- 3 mm screws 30 mm long hex head (x4)
+- 3 mm screws 30 mm long phillips head (x2)
+- An arduino mega or some PCB with code capabilites
+- Breadboard and wires (PCB also works)
+- All 3D printed components
